@@ -281,7 +281,7 @@ public class ProfesorService {
         Result result = new Result();
         try {
             List<Profesor> lista = iProfesorRepository.findByMateria_Idmateria(idmateria);
-            result.objects = new ArrayList<>(lista.stream().map(p -> (Object)p).toList());
+            result.object= new ArrayList<>(lista.stream().map(p -> (Object)p).toList());
             result.correct = true;
             result.status = 200;
         } catch (Exception ex) {

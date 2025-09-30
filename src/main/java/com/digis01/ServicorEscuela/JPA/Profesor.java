@@ -13,6 +13,8 @@ import jakarta.persistence.Table;
 import jakarta.validation.constraints.Email;
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 import org.springframework.format.annotation.DateTimeFormat;
 
 @Entity
@@ -58,6 +60,8 @@ public class Profesor {
     @JoinColumn(name = "idmateria")
 
     public Materia materia;
+
+//    public List<Materia> materias = new ArrayList<>();
 
     public int getIdprofesor() {
         return idprofesor;
